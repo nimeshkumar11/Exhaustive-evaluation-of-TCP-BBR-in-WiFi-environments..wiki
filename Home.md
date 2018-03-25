@@ -5,3 +5,6 @@
 + Completed the setting up a GitHub repo for this project.
 + Uploaded ns-3-dev source code to the GitHub repository.
 
+## Week 2 (March 18 - 24, 2018)
+
++ Read TCP BBR paper.
