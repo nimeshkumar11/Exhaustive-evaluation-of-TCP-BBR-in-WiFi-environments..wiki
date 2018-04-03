@@ -8,3 +8,8 @@
 ## Week 2 (March 18 - 24, 2018)
 
 + Read TCP BBR paper.
+
+## Week 3(March 25-1 April,2018)
+
++ Discussed with class about topolgy
++ Start reading how to create topology
