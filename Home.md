@@ -13,3 +13,8 @@
 
 + Discussed with class about topolgy
 + Start reading how to create topology
+
+
+## Week 4 (April 2-8 April,2018)
+
++ Built a final topology for evaluation.
