@@ -9,12 +9,12 @@
 
 + Read TCP BBR paper.
 
-## Week 3(March 25-1 April,2018)
+## Week 3(March 25 - 1 April, 2018)
 
 + Discussed with class about topology
 + Start reading how to create topology
 
 
-## Week 4 (April 2-8 April,2018)
+## Week 4 (April 2 - 8, 2018)
 
 + Built a final topology for evaluation.
