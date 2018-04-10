@@ -11,7 +11,7 @@
 
 ## Week 3(March 25-1 April,2018)
 
-+ Discussed with class about topolgy
++ Discussed with class about topology
 + Start reading how to create topology
 
 
